@@ -1,8 +1,10 @@
-# llm-safety-gate
+<h1 align="center">llm-safety-gate</h1>
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23503132.svg)](https://doi.org/10.5281/zenodo.23503132)
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.23503132"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23503132.svg" alt="DOI"></a>
+</p>
 
-**Fail-closed content safety for LLM apps.**
+<p align="center"><b>Fail-closed content safety for LLM apps.</b></p>
 
 The ugliest part of shipping a user-content feature on top of a vision/language model is that the
 classifier deciding "is this safe to publish" is itself an unreliable LLM. It returns malformed
@@ -128,3 +130,7 @@ Node 18+.
 
 - [yapoleons-court](https://github.com/abouchard11/yapoleons-court) — shipped game that needs this fail-closed posture
 - [graphiti-neo4j-ops](https://github.com/abouchard11/graphiti-neo4j-ops) — fail-closed ops for the Graphiti store
+
+---
+
+Built by [Alex Bouchard](https://github.com/abouchard11) at [MidnightDev](https://midnightdev.dev) · [Work with me](https://midnightdev.dev/services)
